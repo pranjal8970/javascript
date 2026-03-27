@@ -1,0 +1,85 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            background-color: azure;
+            box-sizing: border-box;
+        }
+        .nav{
+            width: 100%;
+            height: 100px;
+            background-color:khaki ;
+        }
+        .nav ul{
+            display: flex;
+            list-style: none;
+        
+            justify-content: space-around;
+
+        }
+        .nav ul li a{
+            text-decoration: none;
+            color: rgb(162, 27, 27);
+            font-size: 20px;
+            font-weight: bold;
+        }
+        .container{
+            align-items: center;
+            height: 600px;
+            gap:20px;
+            width: 400px;
+            margin: 50px auto;
+            padding: 20px;
+            background-color: #c9d1c8;
+            border-radius: 10px;
+        }
+
+    </style>
+</head>
+<body>
+    <nav class="nav">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">youtue cahnnel</a></li>
+            <li><a href="#">Contact</a></li>
+        </ul>
+    </nav>
+    <div class="container">
+        <form action="/submit">
+  <input type="text" name="name">
+  <button type="submit">Send</button>
+</form>
+        <form action="">
+
+            <p>
+                <label for="height">Height:</label>
+                <input type="text" id="height" name="height">
+                
+            </p>
+        <p>
+            <label for="weight">Weight:</label>
+            <input type="text" id="weight" name="weight">
+        </p>
+        <div>
+            <button type="button">Calculate BMI</button>
+            
+        </div>
+        <div id="result"></div>
+        <div id="weight-guide">
+            <h2>Weight Guide
+                
+            </h2>
+            underweight: BMI less than 18.5<br>
+            normal weight: BMI 18.5 to 24.9<br>
+        </div>
+    </div>
+</form>
+<script src="bmi.js"></script>
+</body>
+</html>

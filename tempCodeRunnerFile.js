@@ -1,0 +1,6 @@
+console.log(myarr[0])
+// myarr.unshift(9)
+// console.log(myarr)
+// myarr.push(6)
+// console.log(myarr.splice(1,3))
+// console.log(myarr)

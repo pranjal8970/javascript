@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ecommerce Product</title>
+
+<style>
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial;
+}
+
+body{
+    background:#f2f2f2;
+}
+
+/* Header */
+header{
+    background:black;
+    color:white;
+    padding:15px;
+    text-align:center;
+}
+
+/* Product Container */
+.container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    color: red;
+}
+
+/* Product Card */
+.product{
+    background:white;
+    display:flex;
+    padding:20px;
+    width:700px;
+    border-radius:10px;
+    box-shadow:0 0 10px gray;
+}
+
+/* Image */
+.product img{
+    width:250px;
+    border-radius:10px;
+}
+
+/* Product Info */
+.info{
+    padding-left:20px;
+
+}
+
+.info h2{
+    margin-bottom:10px;
+}
+
+.price{
+    color:green;
+    font-size:22px;
+    margin:10px 0;
+}
+
+button{
+    background:orange;
+    border:none;
+    padding:10px 20px;
+    margin-top:15px;
+    cursor:pointer;
+}
+
+button:hover{
+    background:darkorange;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+<h1>My Shop</h1>
+</header>
+
+<div class="container">
+
+<div class="product">
+
+<img src="https://via.placeholder.com/250" alt="product">
+
+<div class="info">
+<h2>Smart Watch</h2>
+<p class="price">₹1999</p>
+
+<p>
+This is a smart watch with fitness tracking and notifications.
+</p>
+
+<br>
+
+<label>Quantity:</label>
+<input type="number" value="1">
+
+<br>
+
+<button>Add To Cart</button>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>

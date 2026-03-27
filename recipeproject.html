@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Recipe project</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            overflow: none;
+        }
+        body {
+    overflow: hidden;
+}
+        #navlist{
+            list-style-type: none;
+                display: flex;
+                flex-direction: row;
+                justify-content: space-between;
+            margin-left: 10px;
+            align-items: center;
+            font-size: 20px;
+           
+        }
+        .continer{
+            width: 100vw;
+            /* height: 100vh; */
+           overflow-x:none;
+        }
+        .navcontainer{
+            width: 100%;
+            /* background-color: rgba(125, 125, 172, 0.6); */
+            background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 18%, rgba(0, 212, 255, 1) 100%);
+           min-height: 80px;
+            display: flex;
+                flex-direction: row;
+                justify-content: center;
+            /* margin-left: 10px; */
+            align-items: center;
+            position: relative;
+        }
+        #navlogo{
+            font-size: 30px;
+            font-weight: bold;
+            color: rgb(164, 59, 59);
+        }
+        nav{
+            width: 100%;
+            overflow-x: hidden;
+        }
+        a{
+            text-decoration: none;
+            color:azure;
+            margin: 0px 10px;
+        }
+        footer{
+            width: 100%;
+        }
+        .footerbox{
+             background: linear-gradient(90deg,rgba(2, 0, 36, 1) 0%, rgba(9, 9, 121, 1) 18%, rgba(0, 212, 255, 1) 100%);
+           min-height: 40px;
+          
+           width: 100% ;
+           text-align: center;
+           min-height: 40px;
+            
+        }
+        .footerbox p{
+            color: azure;
+            font-size: 2rem;
+        }
+        .content{
+            width: 50%;
+            margin:auto;
+            border: 2px solid black;
+        }
+        img{
+            width: 200px;
+            height: 200px;
+        }
+        .item{
+            display: flex;
+            justify-content: space-around;
+        }
+    </style>
+</head>
+<body>
+    <header>
+
+        <div class="continer">
+            <div class="navcontainer">
+                <nav>
+                    <ul id="navlist">
+                        <li>
+                            <p id="navlogo">Recipe  dhaba</p>
+                        </li>
+                        <li>
+                            <div>
+                                <a href="#Home">Home</a>
+                                <a href="#Home">Contact</a>
+                                <a href="#Home">About</a>
+                            </div>
+                        </li>
+                        
+                    </ul>
+                </nav>
+            </div>
+        </header>
+    
+    <main>
+
+    </div>
+    <div class="content">
+        <!-- item1 -->
+         <section>
+            <div class="item">
+                <div class="leftbox">
+                    <div>
+
+                        <h2>Gulab jamun</h2>
+                        <h2>Ingredient</h2>
+                        <ul><li>sugar</li>
+                            <li>bread</li>
+                            <li>oil</li>
+                        </ul>
+                    </div>
+                    <div>
+
+                        <h2> process</h2>
+                        <ol>
+                            <li>Lorem, ipsum.</li>
+                            <li>Lorem, ipsum dolor.</li>
+                            <li>Lorem ipsum dolor sit.</li>
+                        </ol>
+                    </div>
+
+                </div>
+                <div class="rightbox">
+                    <img src="Screenshot_2023-03-01-09-35-07-91.jpg" alt="">
+                </div>
+            </div>
+         </section>
+    </div>
+    <div class="content">
+        <!-- item1 -->
+         <section>
+            <div class="item">
+                <div class="leftbox">
+                    <div>
+
+                        <h2>Gulab jamun</h2>
+                        <h2>Ingredient</h2>
+                        <ul><li>sugar</li>
+                            <li>bread</li>
+                            <li>oil</li>
+                        </ul>
+                    </div>
+                    <div>
+
+                        <h2> process</h2>
+                        <ol>
+                            <li>Lorem, ipsum.</li>
+                            <li>Lorem, ipsum dolor.</li>
+                            <li>Lorem ipsum dolor sit.</li>
+                        </ol>
+                    </div>
+
+                </div>
+                <div class="rightbox">
+                    <img src="Screenshot_2023-03-01-09-35-07-91.jpg" alt="">
+                </div>
+            </div>
+         </section>
+    </div>
+</main>
+<footer>
+
+    
+    <div class="footerbox">
+    <p>
+        copyright &copy; Recipe dhaba by pranjal pvt ltd 2023 all rights rederved 
+    </p>
+    </div>
+</footer>
+</body>
+</html>

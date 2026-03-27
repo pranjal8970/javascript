@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Image Grid Layout</title>
+
+    <style>
+        :root{
+            --pea:#ffd2b8;
+            --pa:#fff59d;
+        }
+
+        body{
+            margin:0;
+            font-family: Georgia, serif;
+            background:#ffffff;
+        }
+
+        .wrap{
+            max-width:900px;
+            margin:40px auto;
+        }
+
+        .grid{
+            display:grid;
+            grid-template-columns: 1fr 1fr;
+            grid-template-rows: 260px 360px;
+            gap:10px;
+        }
+
+        .box{
+            padding:18px;
+            box-sizing:border-box;
+        }
+
+        .img{
+            overflow:hidden;
+        }
+
+        .img img{
+            width:100%;
+            height:100%;
+            object-fit:cover;
+            display:block;
+        }
+
+        .title{
+            background:var(--pa);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+
+        .text{
+            background:var(--pea);
+            display:flex;
+            align-items:center;
+            justify-content:center;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="wrap">
+        <div class="grid">
+
+            <!-- Top Left Image -->
+            <div class="box img">
+                <img src="chess.jpg" alt="Chess">
+            </div>
+
+            <!-- Top Right Title -->
+            <div class="box title">
+                <h2>Chess the Game of Intelligence</h2>
+            </div>
+
+            <!-- Bottom Left Text -->
+            <div class="box text">
+                <p>Nature is always pleasant.</p>
+            </div>
+
+            <!-- Bottom Right Image -->
+            <div class="box img">
+                <img src="nature.jpg" alt="Nature">
+            </div>
+
+        </div>
+    </div>
+</body>
+</html>

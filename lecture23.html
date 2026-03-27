@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animation Fix</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .contineer{
+            width: 100vw;
+            height: 100vh;
+            background-color: seashell;
+            border: 5px solid black;
+        }
+
+        .box{
+            background-color: blue;
+            height: 200px;
+            width: 200px;
+            border: 2px solid black;
+            border-radius: 10px;
+            margin: 10px;
+
+            /* ❌ ERROR (missing position)
+               Without position, top & left will NOT work */
+
+            position: relative; /* ✅ FIX ADDED */
+
+            animation-name: rightmovement;
+            animation-duration: 5s;
+            animation-iteration-count: infinite;
+            animation-direction: alternate;
+        }
+
+        @keyframes rightmovement{
+            from{
+                top: 0px;
+                left: 0px;
+            }
+            to{
+                top: 0px;
+                left: 1200px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="contineer">
+        <div class="box"></div>
+    </div>
+</body>
+</html>
